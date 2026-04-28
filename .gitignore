@@ -1,0 +1,50 @@
+# Hack-Android - Git Ignore File
+
+# Output directory (generated APKs)
+output/
+*.apk
+
+# Log files
+.logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Backup files
+*.backup
+*~
+
+# APK specific
+*.dex
+*.class
+
+# Decompiled APK directories
+/payload/
+/original/
+
+# Test outputs
+test_output/
+
+# Personal notes
+notes.txt
+TODO.txt
